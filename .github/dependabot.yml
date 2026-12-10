@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule: { interval: weekly }
     groups: { rust: { patterns: ["*"] } }
+    ignore:
+      # ureq 3 removed the tls feature used by Worthwatch and needs a manual migration.
+      - dependency-name: ureq
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: npm
     directory: /ui
     schedule: { interval: weekly }
