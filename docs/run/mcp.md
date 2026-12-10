@@ -101,7 +101,7 @@ When Claude calls `propose_update`, the Chat item in the Worthwatch sidebar show
 2. Review the card. It shows each change and its effect on net worth.
 3. Select **Approve** to save, or **Discard** to drop it.
 
-Pending proposals live in memory. If you restart Worthwatch, they are dropped.
+To keep Worthwatch simple, pending MCP proposals are stored in memory and cleared when the app restarts.
 
 ## Troubleshoot
 
