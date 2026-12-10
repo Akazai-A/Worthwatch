@@ -1,6 +1,7 @@
 /target
 /ui/node_modules
 /ui/dist
+/ui/.svelte-check
 /data/*
 !/data/ledger.example.yaml
 .env
