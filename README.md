@@ -102,8 +102,6 @@ Worthwatch includes an [MCP](https://modelcontextprotocol.io) server. Run `worth
 - Answer questions such as "How much of my money is in US tech?" from your real numbers.
 - Propose updates, such as "Visa is down to 640". Each proposal waits in Chat until you select **Approve**.
 
-To keep Worthwatch simple, pending MCP proposals are stored in memory and cleared when the app restarts.
-
 The assistant never writes to your ledger directly. To set it up, see [Connect an AI assistant](docs/run/mcp.md).
 
 ## Quick start
